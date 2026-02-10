@@ -1,8 +1,14 @@
-# main.py
-# Placeholder – feature modules will be added later
+from add import add
+from sub import sub
+from mul import mul
 
 def main():
-    print("Calculator app – features coming soon")
+    a = 10
+    b = 5
+
+    print("Addition:", add(a, b))
+    print("Subtraction:", sub(a, b))
+    print("Multiplication:", mul(a, b))
 
 if __name__ == "__main__":
     main()
